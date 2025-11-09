@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Quick Notes",
+  "version": "1.0",
+  "description": "Simple popup notepad that saves notes locally.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon/icon48.png"
+  },
+  "permissions": ["storage"],
+  "icons":{
+    "48":"icon/icon48.png",
+    "100":"icon/icon100.png",
+    "128":"icon/icon128.png"
+  }
+}
