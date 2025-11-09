@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Quick Notes",
+  "name": "Quick Notes – Simple Notepad & Sticky Notes for Chrome",
   "version": "1.0",
-  "description": "Simple popup notepad that saves notes locally.",
+  "description": "Take quick notes right in your browser. Simple, fast, and secure notepad that saves notes locally — no sign-in required.",
   "action": {
     "default_popup": "popup.html",
     "default_icon": "icon/icon48.png"
