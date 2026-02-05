@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <title>Quick Notes</title>
     <link rel="stylesheet" href="popup.css">
 </head>
+
 <body>
     <div class="window">
         <div class="title-bar">
@@ -14,12 +16,19 @@
                 <span class="green"></span>
             </div>
             <div class="title">Quick Notes</div>
+            <button id="copyBtn" title="Copy to Clipboard">📋</button>
+            <button id="themeToggle" title="Toggle Dark Mode">🌙</button>
         </div>
         <div class="container">
-            <textarea id="note" placeholder="Type your note here..."></textarea>
-            <div id="status" class="fade">Saved</div>            
+            <textarea id="note" placeholder="Type your note here..." autofocus></textarea>
+            <div class="footer-actions">
+                <a href="https://chromewebstore.google.com/detail/quick-notes-%E2%80%93-simple-note/iafmmecnenhlpaaggakfkamehmlflghp/reviews" target="_blank"
+                    id="rateLink">⭐ Rate Quick Notes</a>
+                <div id="status">Saved</div>
+            </div>
         </div>
     </div>
     <script src="popup.js"></script>
 </body>
+
 </html>
